@@ -1,7 +1,16 @@
 # Hi, I'm Lily 🫀🧠
 
-### Neuroscience Student | Neural Engineering |
-### Brain-Computer Interfaces | Computational Neuroscience
+<table>
+  <tr>
+    <td>
+      <img src="assets/bunnie.gif" width="150">
+    </td>
+    <td>
+      <h3>Exploring the brain through technology.</h3>
+      Neuroscience · Neural Engineering · BCI
+    </td>
+  </tr>
+</table>
 
 I am an undergraduate neuroscience student with
 a minor in data science, interested in the
