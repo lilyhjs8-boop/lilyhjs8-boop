@@ -3,7 +3,7 @@
 <hr>
 
 <p align="center">
-  <img src="assets/bunnie.gif" width="200">
+  <img src="assets/bunny.gif" width="200">
 </p>
 
 **Neuroscience Student | Neurotechnology · Brain-Computer Interfaces · Neural Engineering**
