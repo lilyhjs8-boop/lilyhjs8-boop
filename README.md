@@ -8,9 +8,6 @@
 
 <hr>
 
-<p align="center">
-  <small>Neuroscience student interested in neurotechnology and brain-computer interfaces.</small>
-</p>
 I am interested in understanding how the brain learns to reason, remember, and perceive the world, and how we can investigate these processes through computational models.    
     
 I explore the intersection of biological technology development and artificial systems through independent technical projects and neuroscience research, with an emphasis on reproducible analysis and understanding the computational foundations of brain-computer interfaces. 
