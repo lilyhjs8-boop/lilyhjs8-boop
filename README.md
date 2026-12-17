@@ -8,7 +8,7 @@
 
 <hr>
 
-<p style="font-size: 12px;">
+<p style="font-size: 11px;">
   This is smaller text.
 </p>
 
