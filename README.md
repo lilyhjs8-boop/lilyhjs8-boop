@@ -1,4 +1,4 @@
-# Lily Hwang
+# Hi, I'm Lily 🫀🧠
 
 ### Neuroscience Student | Neural Engineering |
 ### Brain-Computer Interfaces | Computational Neuroscience
@@ -6,7 +6,7 @@
 I am an undergraduate neuroscience student with
 a minor in data science, interested in the
 intersection of neuroscience, neural engineering,
-and brain-computer interface technologies.
+and brain-computer interface technologies. 
 
 My interests include neural signal processing,
 neural decoding, motor imagery, computational
