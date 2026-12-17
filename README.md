@@ -69,7 +69,7 @@ Machine Learning: Scikit-learn, PyTorch
 
 ## Education
 
-B.S. Neuroscience
-Minor in Data Science
-George Washington University
-Expected Graduation: Dec 2027
+B.S. Neuroscience  
+Minor in Data Science  
+George Washington University  
+Expected Graduation: Dec 2027  
