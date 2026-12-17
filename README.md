@@ -4,7 +4,7 @@
   <img src="assets/bunny.gif" width="200">
 </p>
 
-## **Computational Neuroscience Student Researcher | Brain-Computer Interfaces · Neurotechnology · Neural Engineering** 
+### **Computational Neuroscience Student Researcher | Brain-Computer Interfaces · Neurotechnology · Neural Engineering** 
 
 <hr>
 
