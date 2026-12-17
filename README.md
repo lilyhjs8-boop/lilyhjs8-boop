@@ -50,7 +50,7 @@ resting and motor movement conditions.
 
 ---
 
-## Technical Interests
+## 💻 Technical Interests
 
 Programming: Python, R
 
@@ -64,7 +64,7 @@ Machine Learning: Scikit-learn, PyTorch
 
 ---
 
-## Education
+## 🪷 Education
 
 B.S. Neuroscience  
 Minor in Data Science  
