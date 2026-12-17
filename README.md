@@ -61,6 +61,10 @@ Machine Learning: Scikit-learn, PyTorch
 
 ---
 
+## 📂 Research Questions
+- What computational principles support human intelligence?
+- What can artificial neural networks teach us about cognition?
+
 ## 🪷 Education
 
 B.S. Neuroscience  
