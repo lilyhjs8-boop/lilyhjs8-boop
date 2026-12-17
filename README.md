@@ -4,18 +4,13 @@
   <img src="assets/bunny.gif" width="200">
 </p>
 
-<h4> **Computational Neuroscience Student Researcher | Brain-Computer Interfaces · Neurotechnology · Neural Engineering** </h4>
+**Computational Neuroscience Student Researcher | Brain-Computer Interfaces · Neurotechnology · Neural Engineering** 
 
 <hr>
 
 I am an undergraduate neuroscience student with
 a minor in data science, interested in the
-intersection of neuroscience, neural engineering,
-and brain-computer interface technologies. 
-
-My interests include neural signal processing,
-neural decoding, motor imagery, computational
-neuroscience, and neurotechnology development.
+intersection of biological technology development and artificial systems.
 
 I explore these areas through independent
 technical projects and neuroscience research,
