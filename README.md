@@ -1,7 +1,5 @@
 # Hi, I'm Lily 🫀🧠
 
-<hr>
-
 <p align="center">
   <img src="assets/bunny.gif" width="200">
 </p>
