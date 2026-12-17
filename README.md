@@ -1,4 +1,4 @@
-# Hi, I'm Lily 🫀🧠
+# Hi, I'm Lily 🧠
 
 <p align="center">
   <img src="assets/bunny.gif" width="200">
